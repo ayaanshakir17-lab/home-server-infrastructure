@@ -1,0 +1,116 @@
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Config Files (don't commit actual configs, only examples)
+!configs/**/*.example
+!configs/**/*.example.*
+configs/**/*.conf
+configs/**/*.cfg
+configs/**/smb.conf
+configs/**/sshd_config
+
+# SSH Keys & Certificates
+.ssh/
+*.key
+*.pem
+*.crt
+*.pub
+id_rsa
+id_rsa.pub
+
+# Secrets Directory
+secrets/
+secret/
+
+# Log Files
+*.log
+logs/
+*.log.*
+
+# Backup & Temporary Files
+*.backup
+*.bak
+backups/
+*.tmp
+*.temp
+*~
+
+# System & OS Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.directory
+
+# IDE & Editor
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+.vim/
+.netrwhist
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+venv/
+env/
+.python-version
+
+# Node.js (if applicable)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+
+# Docker Volumes & Data
+docker-volumes/
+volumes/
+
+# Git
+.git/
+.gitkeep (but DO track important empty dirs)
+
+# macOS
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE Generated
+*.iml
+.gradle
+.idea
+out/
+
+# Misc
+.cache/
+.DS_Store
+.env.dev.local
+.env.test.local
+
+# Keep example files (important!)
+!.env.example
+!**/*.example
+!**/*.example.*
